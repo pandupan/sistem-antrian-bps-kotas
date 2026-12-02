@@ -1,0 +1,28 @@
+# Local database credentials and environment
+.env
+.env.*
+!.env.example
+**/koneksi.local.php
+/sabuta/koneksi.php
+/sakumit/koneksi.php
+
+# Database exports can contain visitor and partner records
+**/*.sql
+!aplikasi-antrian-berbasis-web-master/database/db_antrian.sql
+!sabuta/database/3278_sabuta_schema.sql
+
+# Uploaded photos and runtime logs
+/sabuta/upload/**
+!/sabuta/upload/.gitkeep
+/sakumit/upload/**
+!/sakumit/upload/.gitkeep
+**/error_log
+**/*.log
+**/logs/**
+
+# Dependencies and machine-specific files
+**/node_modules/
+**/vendor/
+**/.vscode/
+**/.DS_Store
+**/Thumbs.db
